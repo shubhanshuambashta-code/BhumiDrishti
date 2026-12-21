@@ -8,7 +8,7 @@ services:
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-bhumidrishti}
       POSTGRES_USER: ${POSTGRES_USER:-bhumidrishti}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bhumidrishti_dev_2026}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in a local .env file}
     ports:
       - "5432:5432"
     volumes:
@@ -31,7 +31,7 @@ services:
     environment:
       NODE_ENV: production
       PORT: 3001
-      DATABASE_URL: postgresql://${POSTGRES_USER:-bhumidrishti}:${POSTGRES_PASSWORD:-bhumidrishti_dev_2026}@db:5432/${POSTGRES_DB:-bhumidrishti}
+      DATABASE_URL: postgresql://${POSTGRES_USER:-bhumidrishti}:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in a local .env file}@db:5432/${POSTGRES_DB:-bhumidrishti}
       ML_SERVICE_URL: http://ml:8001
       CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:3000}
       DATA_PATH: /app/data
