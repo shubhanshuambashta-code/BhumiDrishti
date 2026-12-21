@@ -6,6 +6,10 @@ A production-quality GIS-based Land Acquisition & Project Risk Intelligence plat
 
 ---
 
+## Local setup
+
+Copy `.env.example` to `.env`, set `POSTGRES_PASSWORD` to a unique local value, then run `docker compose up --build`. Keep `.env` out of Git. For a backend run outside Docker, set `DATABASE_URL` locally with the same database credentials.
+
 ## ⚠️ Important Disclaimer
 
 All data shown in this platform is **Prototype / Demonstration Data**. No real government data, personal information, or official ownership records are used. All parcel references are anonymized identifiers.
