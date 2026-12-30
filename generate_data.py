@@ -2,8 +2,9 @@ import os
 import json
 import random
 import csv
+from pathlib import Path
 
-BASE_DIR = r"C:\Users\shubhanshu ambshta\.gemini\antigravity\scratch\BhumiDrishti"
+BASE_DIR = Path(__file__).resolve().parent
 
 def ensure_dir(path):
     os.makedirs(path, exist_ok=True)
